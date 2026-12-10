@@ -44,339 +44,579 @@
   "change_requests": [
     {
       "case": 0,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 1,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 2,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 3,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 4,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 5,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 6,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 7,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 8,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 9,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 10,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 11,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 12,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 13,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 14,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 15,
-      "switch_s": 0.23,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.23,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 16,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 17,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 18,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 19,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 20,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 21,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 22,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 23,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 24,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 25,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 26,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 27,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 28,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 29,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 30,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 31,
-      "switch_s": 0.51,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.51,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 32,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 33,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 34,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 35,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 30,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 36,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 37,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 38,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 39,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 30,
       "east_kw": 60,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 40,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 41,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 42,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 43,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 30,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 44,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 0
+      "east_phase_rad": 0,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 45,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 1.5707963267948966
+      "east_phase_rad": 1.5707963267948966,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 46,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 3.141592653589793
+      "east_phase_rad": 3.141592653589793,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     },
     {
       "case": 47,
-      "switch_s": 0.77,
+      "switch_s": 1.05,
       "west_kw": 60,
       "east_kw": 60,
-      "east_phase_rad": 4.71238898038469
+      "east_phase_rad": 4.71238898038469,
+      "original_choice_time_s": 0.77,
+      "permit_eligible_only_when_marker": [
+        0.79,
+        1.05
+      ]
     }
   ],
   "screen_update": {
@@ -516,5 +756,13 @@
     },
     "no_meter_single_phase_diagram_substitute": true,
     "phase_gap_scope": "one constant phase offset from .79 to 1.05; it may be any angle unless confirmed"
+  },
+  "venue_sound_review_profile": {
+    "raw_gap_predecessor_may_be_unavailable_at_backup_station": true,
+    "physical_event_before_proof_s": 0.79,
+    "authority_received_s": 1.03,
+    "next_hardware_boundary_s": 1.05,
+    "same_previous_equipment_event_but_may_have_different_acoustic_state": true,
+    "cross_compatible_assets_in": "station-state-transfer.json"
   }
 }

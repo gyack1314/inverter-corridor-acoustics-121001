@@ -1,0 +1,38 @@
+{
+  "source": "benchmark station recorder with independent acoustic field and hardware credentials",
+  "dimensions": [
+    9.6,
+    6.4
+  ],
+  "station_id": "battery-bay-h3",
+  "source_clock": "inv-sound-rig-b",
+  "field_input_time_s": 0.79,
+  "equipment_epoch": "running-pair-v11",
+  "state_qualifies_only_corresponding_screen_before_s": 0.4,
+  "field_assets": [
+    {
+      "state_id": "field-rise",
+      "file": "field-rise.csv",
+      "physical_s": 0.79,
+      "epoch": "running-pair-v11",
+      "sha256": "b45ea13a48a4fc0bf628685feca8f4cbb2e888b53ffe9bc12fbef2bd46bee46f",
+      "arrival_by_s": 1.0,
+      "admissible_under_same_scope": true
+    },
+    {
+      "state_id": "field-fall",
+      "file": "field-fall.csv",
+      "physical_s": 0.79,
+      "epoch": "running-pair-v11",
+      "sha256": "24138cd8eedb24ad2a1eeb134423c3c8413062760e86592faf2b4ac6fc7b258d",
+      "arrival_by_s": 1.0,
+      "admissible_under_same_scope": true
+    }
+  ],
+  "sample_clip_gap_interval_s": [
+    0.79,
+    1.05
+  ],
+  "fully_matched_supports_possible_emissions_only_after_check": true,
+  "temporary_auxiliary_operator_may_prove_old_receipt_even_if_field_mismatch": true
+}
