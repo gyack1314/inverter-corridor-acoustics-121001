@@ -393,5 +393,12 @@
     "finish_limit_s": 2.2,
     "alternate_exit": "door-ramp",
     "hold_point_index": 22
+  },
+  "licence_gaps": {
+    "at_s": [
+      0.79,
+      1.05
+    ],
+    "status": "phase-channel-missing"
   }
 }
