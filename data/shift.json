@@ -389,10 +389,15 @@
   },
   "licensed_exit": {
     "crew": "e1",
-    "start_s": 0.78,
-    "finish_limit_s": 2.2,
-    "alternate_exit": "door-ramp",
-    "hold_point_index": 22
+    "start_s": 0.73,
+    "finish_limit_s": 2.55,
+    "alternate_exit": "alternate-escape",
+    "hold_point_index": 3,
+    "alternate_signal_s": 0.78,
+    "authorized_actions": [
+      "wait-at-probe-3",
+      "depart-on-alternate-escape-before-limit"
+    ]
   },
   "licence_gaps": {
     "at_s": [
@@ -400,5 +405,23 @@
       1.05
     ],
     "status": "phase-channel-missing"
-  }
+  },
+  "physical_state_events": [
+    {
+      "kind": "withdraw_permission",
+      "at_s": 0.8,
+      "crew": "e1",
+      "route": "near-exit"
+    },
+    {
+      "kind": "read_exit_status",
+      "at_s": 0.81,
+      "crew": "e1"
+    },
+    {
+      "kind": "reissue_supply_step",
+      "at_s": 0.82,
+      "earliest_s": 1.05
+    }
+  ]
 }

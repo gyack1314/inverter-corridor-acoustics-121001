@@ -254,6 +254,17 @@
       16,
       24,
       32
+    ],
+    "alternate-escape": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      11,
+      16,
+      24,
+      32
     ]
   },
   "prediction_s": 4.0,
@@ -272,5 +283,11 @@
       2.3
     ]
   },
-  "source_reference_power_pa_s2": "peak planar drive at centre"
+  "source_reference_power_pa_s2": "peak planar drive at centre",
+  "connector_rule": {
+    "from_probe": 3,
+    "to_probe": 7,
+    "travel_s": 0.24,
+    "intermediate_position": 5
+  }
 }
