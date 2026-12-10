@@ -292,5 +292,22 @@
   },
   "acoustic_contract": {
     "uncertain_phase_full_circle": true
+  },
+  "source_qualification": {
+    "different_vendor_amplifier_gain_possible": [
+      0.93,
+      1.09
+    ],
+    "measured_station_field_tolerance_pa": 0.038,
+    "split_sound_model_exceptions": [
+      "damper reinstalled"
+    ],
+    "near_receiver_review_delay_s": 0.02,
+    "measured_input_angular_reference_degrees": [
+      0,
+      90,
+      180,
+      270
+    ]
   }
 }
