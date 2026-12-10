@@ -787,7 +787,10 @@
       "source_epoch_label": "test-series-15"
     },
     "no_meter_single_phase_diagram_substitute": true,
-    "phase_gap_scope": "one constant phase offset from .79 to 1.05; it may be any angle unless confirmed"
+    "phase_gap_scope": "one constant phase offset from .79 to 1.05; it may be any angle unless confirmed",
+    "independent_screen_boundary_report": "isolation-requalification.json",
+    "requalification_same_business_gate_s": 1.05,
+    "requalification_scope": "physical installation ambiguity: among fits, both effective impedance range and correlated source gains must qualify at actual field at 1.048"
   },
   "venue_sound_review_profile": {
     "raw_gap_predecessor_may_be_unavailable_at_backup_station": true,
@@ -803,7 +806,8 @@
       "dose_abs_pa2_s": 0.01,
       "peak_abs_pa": 0.04,
       "source": "in-date worn recorder checkpoint"
-    }
+    },
+    "matched_initial_velocity_is_not_complete_without_screen_qualification": true
   },
   "source_excitation_trigger": "t1.048 field replaces continuing pressure/particle motion; accepted power and recoverable drive histories remain distinct"
 }

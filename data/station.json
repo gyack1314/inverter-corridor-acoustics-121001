@@ -314,7 +314,7 @@
       180,
       270
     ],
-    "qualifying_drive_amplitude_error_fraction": 0.03,
-    "selected_boundary_data": "bench corroborates chosen band"
+    "selected_boundary_data": "nominal installation is used only when appropriate report excludes other fitted range",
+    "accepted_transfer_report": "isolation-requalification.json"
   }
 }

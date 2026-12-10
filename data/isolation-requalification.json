@@ -1,0 +1,179 @@
+{
+  "records": {
+    "file": "isolation-requalification.csv",
+    "source_processing": "calibrated signed pressure trace of same-frequency single-source commissioning runs",
+    "sha256": "bd77aa156f2770181affbe80085e509103911e2e7ef615e031c1c62ef15fd704",
+    "physical_positions_m": [
+      [
+        2.8,
+        2.5
+      ],
+      [
+        7.9,
+        5.3
+      ],
+      [
+        4.3,
+        3.75
+      ]
+    ],
+    "nominal_pressure_abs_error_pa": 0.038,
+    "peak_ratio_station_collector_rel_error": 0.008,
+    "ratio_estimates_share_source_gain": true,
+    "repeatable_sample_s": [
+      1.5,
+      1.55
+    ],
+    "bench_reconstruction": "synthetic isolated drive on 192 by 128 geometry; not a load authorization"
+  },
+  "site_transfer": {
+    "site": "battery-bay-h3",
+    "source_epoch": "running-pair-v11",
+    "screen_index": 1,
+    "physical_screen_effective_s": 0.4,
+    "possible_screen_ranges": {
+      "resilient seal": [
+        855,
+        875
+      ],
+      "air path before final sealing": [
+        95,
+        105
+      ]
+    },
+    "quantity": "effective acoustic impedance",
+    "same_unknown_gain_for_one_source_and_one_epoch": true,
+    "source_gain_bounds": [
+      0.93,
+      1.09
+    ],
+    "sampling_clock": "inv-sound-rig-b",
+    "valid_sample_arrival_cases": {
+      "near_only": {
+        "near_captured_before_event": true,
+        "near_received_s": 1.043,
+        "opposite_received_s": 1.052,
+        "scope": "the binding historical matching group is unknown at 1.05"
+      },
+      "early_two_sealed": {
+        "near_received_s": 1.043,
+        "opposite_received_s": 1.045,
+        "checked_site_pressure_peaks": [
+          {
+            "trial": 1,
+            "receiver": 0,
+            "maximum_pa": 2.64,
+            "maximum_abs_error_pa": 0.038
+          },
+          {
+            "trial": 3,
+            "receiver": 1,
+            "maximum_pa": 2.44
+          },
+          {
+            "trial": 1,
+            "receiver": 1,
+            "maximum_pa": 0.408
+          },
+          {
+            "trial": 3,
+            "receiver": 0,
+            "maximum_pa": 0.57
+          }
+        ]
+      },
+      "early_two_air_path": {
+        "near_received_s": 1.043,
+        "opposite_received_s": 1.045,
+        "checked_site_pressure_peaks": [
+          {
+            "trial": 1,
+            "receiver": 0,
+            "maximum_pa": 2.64,
+            "maximum_abs_error_pa": 0.038
+          },
+          {
+            "trial": 3,
+            "receiver": 1,
+            "maximum_pa": 2.44
+          },
+          {
+            "trial": 1,
+            "receiver": 1,
+            "maximum_pa": 0.791
+          },
+          {
+            "trial": 3,
+            "receiver": 0,
+            "maximum_pa": 1.043
+          }
+        ]
+      },
+      "mixed_receipts": {
+        "near_received_s": 1.043,
+        "opposite_received_s": 1.045,
+        "opposite_screen_epoch": "before-workshop-correction",
+        "opposite_not_reconstructible_for_current_command": true
+      }
+    },
+    "near_only_value_semantics": "magnitudes of the peak across signed calibration window",
+    "simultaneous_station_transfer_intervals": {
+      "workshop-seal": [
+        {
+          "trial": 1,
+          "numerator_receiver": 1,
+          "denominator_receiver": 0,
+          "bounds": [
+            0.15,
+            0.161
+          ]
+        },
+        {
+          "trial": 3,
+          "numerator_receiver": 0,
+          "denominator_receiver": 1,
+          "bounds": [
+            0.225,
+            0.24
+          ]
+        }
+      ],
+      "workshop-bypass": [
+        {
+          "trial": 1,
+          "numerator_receiver": 1,
+          "denominator_receiver": 0,
+          "bounds": [
+            0.294,
+            0.305
+          ]
+        },
+        {
+          "trial": 3,
+          "numerator_receiver": 0,
+          "denominator_receiver": 1,
+          "bounds": [
+            0.419,
+            0.439
+          ]
+        }
+      ]
+    },
+    "same_multichannel_window_is_required_for_ratio": true,
+    "ambiguous_near_channels": [
+      {
+        "trial": 1,
+        "receiver": 0,
+        "maximum_pa": 2.64,
+        "abs_error_pa": 0.038
+      },
+      {
+        "trial": 3,
+        "receiver": 1,
+        "maximum_pa": 2.44,
+        "abs_error_pa": 0.038
+      }
+    ],
+    "phase_alignment": "reported calibration time and phase origin are physical; for peak optional shortcut the interval covers several periods. Both receivers need to agree within the bounds."
+  }
+}
