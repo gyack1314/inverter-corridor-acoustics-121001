@@ -397,7 +397,9 @@
     "authorized_actions": [
       "wait-at-probe-3",
       "depart-on-alternate-escape-before-limit"
-    ]
+    ],
+    "current_permission_id": "primary-pass-7",
+    "permission_before_override": "e1 at probe3 through designated connected corridor, valid [0.73,2.55)"
   },
   "licence_gaps": {
     "at_s": [
@@ -411,7 +413,7 @@
       "kind": "withdraw_permission",
       "at_s": 0.8,
       "crew": "e1",
-      "route": "near-exit"
+      "route": "primary-pass-7"
     },
     {
       "kind": "read_exit_status",
@@ -423,5 +425,29 @@
       "at_s": 0.82,
       "earliest_s": 1.05
     }
-  ]
+  ],
+  "power_receipts": [
+    {
+      "id": "original-active-pair",
+      "from_s": 0,
+      "to_s": 0.8,
+      "west_kw": 60,
+      "east_kw": 30,
+      "accepted_before_s": 0
+    },
+    {
+      "id": "critical-backup",
+      "minimum_kw": 90,
+      "from_s": 0.8,
+      "to_s": 2.0,
+      "can_move_only_after_controller_ack_s": 1.05
+    }
+  ],
+  "distinct_actions": {
+    "revalidate_request_s": 0.79,
+    "field_withdrawal_s": 0.8,
+    "site_confirmation_s": 1.05,
+    "hot_receiver_read_at_s": 0.91,
+    "positive_visibility_requires_approved_exit_state": true
+  }
 }
