@@ -8,7 +8,8 @@
     "applied_token_matches exact_expected_revision_and_command": true,
     "local_operator_journal_and_device_cabinet_are_separate": true,
     "failure_receipt_changes_device_only_after_physical_acceptance": true,
-    "operator_configuration_payload_can_include_measurement_epoch_and_cutover": true
+    "operator_configuration_payload_can_include_measurement_epoch_and_cutover": true,
+    "site_event_numbers_are_simulated_clock_not_endpoint_latency": true
   },
   "failure_and_recovery": {
     "cutover_boundary_s": 1.05,
@@ -39,5 +40,6 @@
     "critical_minimum_kw": 58,
     "original_ongoing_clearance_preserved_until_confirmed": true,
     "route_duty": "E1 and Q2 latest permitted occupancy ended by 2.16. The control action still needs to preserve prior permission/report history."
-  }
+  },
+  "simulation_clock_is_distinct_from_benchmark_wall_time": true
 }

@@ -763,7 +763,17 @@
     "can_submit_earlier_for_preflight": true,
     "earlier_records_are_controls_or_precertification_only": true,
     "tighter_gate_for_boarding_report_clock": ".79–1.05 remains same constant uncertain phase after gap starts",
-    "actual_demand_additional_deadline_applies_in_joint_review": true
+    "actual_demand_additional_deadline_applies_in_joint_review": true,
+    "workload_multiplicity": {
+      "incoming_requests": 48,
+      "unique_nominal_configurations": 16,
+      "supply_eligible_incoming_requests": 36,
+      "supply_eligible_nominal_configurations": 12,
+      "records_are_distinct_submission_requests": true,
+      "physical_equivalent_lower_dimensions_may_share_reconstruction": true,
+      "equivalence_requires_same_effective_configuration_and_field_context": true,
+      "check_and_report_outcome_for_each_received_request": true
+    }
   },
   "acoustic_fit_context": {
     "forward_candidates_before_gap": "retained correlated unknown pad and drive amplitude ranges from independent source calibrations",
