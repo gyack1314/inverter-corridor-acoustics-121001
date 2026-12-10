@@ -12,3 +12,8 @@ target_compile_features(inverter_selector PRIVATE cxx_std_20)
 target_compile_options(inverter_selector PRIVATE -Wall -Wextra -Wpedantic)
 add_test(NAME selector_restart_baseline COMMAND inverter_selector "${CMAKE_CURRENT_BINARY_DIR}/selector-baseline-empty.state" read)
 set_tests_properties(selector_restart_baseline PROPERTIES PASS_REGULAR_EXPRESSION "current_revision=71")
+
+add_executable(field_cursor tools/field_cursor.cpp)
+target_compile_features(field_cursor PRIVATE cxx_std_20)
+target_compile_options(field_cursor PRIVATE -Wall -Wextra -Wpedantic)
+add_test(NAME field_recorder_sample COMMAND field_cursor "${CMAKE_CURRENT_SOURCE_DIR}/data/field-rise.csv" 4 3.7)
