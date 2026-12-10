@@ -45,7 +45,8 @@
   "effective_screen_state": {
     "index": 1,
     "physical_effective_s": 0.4,
-    "observed_impedance_pa_s_m": 865
+    "nominal_impedance_pa_s_m": 865,
+    "field_qualification_requires_received_isolation_record": true
   },
   "receiver_source_epoch": "running-pair-v11",
   "field_scope": {
