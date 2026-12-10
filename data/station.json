@@ -56,9 +56,9 @@
       ],
       "source_amplitude_pa_s2": [
         0,
-        120000,
-        280000,
-        450000
+        4800000,
+        11200000,
+        18000000
       ]
     },
     {
@@ -76,9 +76,9 @@
       ],
       "source_amplitude_pa_s2": [
         0,
-        100000,
-        240000,
-        400000
+        4000000,
+        9600000,
+        16000000
       ]
     }
   ],
@@ -289,5 +289,8 @@
     "to_probe": 7,
     "travel_s": 0.24,
     "intermediate_position": 5
+  },
+  "acoustic_contract": {
+    "uncertain_phase_full_circle": true
   }
 }
