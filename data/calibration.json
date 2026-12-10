@@ -1,0 +1,30 @@
+[
+  {
+    "id": "overlap",
+    "edition": "closed-calibration",
+    "extent_m": [
+      9.6,
+      6.4
+    ],
+    "all_edges": "hard",
+    "c_m_s": 343,
+    "damping_s_inv": 4.2,
+    "sample_y_m": 1.6,
+    "initial_asset": "overlap.csv",
+    "sources_after_zero": false
+  },
+  {
+    "id": "near-null",
+    "edition": "closed-calibration",
+    "extent_m": [
+      9.6,
+      6.4
+    ],
+    "all_edges": "hard",
+    "c_m_s": 343,
+    "damping_s_inv": 4.2,
+    "sample_y_m": 1.6,
+    "initial_asset": "near-null.csv",
+    "sources_after_zero": false
+  }
+]

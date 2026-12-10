@@ -1,0 +1,397 @@
+{
+  "demand_kw": [
+    [
+      0,
+      78
+    ],
+    [
+      0.8,
+      90
+    ],
+    [
+      2,
+      58
+    ]
+  ],
+  "trajectory": [
+    {
+      "crew": "e1",
+      "path": "corridor",
+      "entered_s": -0.23,
+      "station_interval_s": 0.16,
+      "limits_peak_pa": 4.5,
+      "dose_pa2_s": 4.8,
+      "exit": "door-ramp"
+    },
+    {
+      "crew": "q2",
+      "path": "near-exit",
+      "earliest_s": 0.38,
+      "station_interval_s": 0.24,
+      "limits_peak_pa": 4.2,
+      "dose_pa2_s": 5.1
+    }
+  ],
+  "current": {
+    "west_kw": 60,
+    "east_kw": 30,
+    "west_phase_rad": 0.2,
+    "east_phase_rad": 1.11,
+    "prehistory_s": 0.65
+  },
+  "change_requests": [
+    {
+      "case": 0,
+      "switch_s": 0.23,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 1,
+      "switch_s": 0.23,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 2,
+      "switch_s": 0.23,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 3,
+      "switch_s": 0.23,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 4,
+      "switch_s": 0.23,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 5,
+      "switch_s": 0.23,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 6,
+      "switch_s": 0.23,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 7,
+      "switch_s": 0.23,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 8,
+      "switch_s": 0.23,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 9,
+      "switch_s": 0.23,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 10,
+      "switch_s": 0.23,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 11,
+      "switch_s": 0.23,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 12,
+      "switch_s": 0.23,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 13,
+      "switch_s": 0.23,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 14,
+      "switch_s": 0.23,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 15,
+      "switch_s": 0.23,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 16,
+      "switch_s": 0.51,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 17,
+      "switch_s": 0.51,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 18,
+      "switch_s": 0.51,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 19,
+      "switch_s": 0.51,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 20,
+      "switch_s": 0.51,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 21,
+      "switch_s": 0.51,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 22,
+      "switch_s": 0.51,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 23,
+      "switch_s": 0.51,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 24,
+      "switch_s": 0.51,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 25,
+      "switch_s": 0.51,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 26,
+      "switch_s": 0.51,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 27,
+      "switch_s": 0.51,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 28,
+      "switch_s": 0.51,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 29,
+      "switch_s": 0.51,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 30,
+      "switch_s": 0.51,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 31,
+      "switch_s": 0.51,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 32,
+      "switch_s": 0.77,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 33,
+      "switch_s": 0.77,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 34,
+      "switch_s": 0.77,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 35,
+      "switch_s": 0.77,
+      "west_kw": 30,
+      "east_kw": 30,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 36,
+      "switch_s": 0.77,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 37,
+      "switch_s": 0.77,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 38,
+      "switch_s": 0.77,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 39,
+      "switch_s": 0.77,
+      "west_kw": 30,
+      "east_kw": 60,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 40,
+      "switch_s": 0.77,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 41,
+      "switch_s": 0.77,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 42,
+      "switch_s": 0.77,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 43,
+      "switch_s": 0.77,
+      "west_kw": 60,
+      "east_kw": 30,
+      "east_phase_rad": 4.71238898038469
+    },
+    {
+      "case": 44,
+      "switch_s": 0.77,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 0
+    },
+    {
+      "case": 45,
+      "switch_s": 0.77,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 1.5707963267948966
+    },
+    {
+      "case": 46,
+      "switch_s": 0.77,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 3.141592653589793
+    },
+    {
+      "case": 47,
+      "switch_s": 0.77,
+      "west_kw": 60,
+      "east_kw": 60,
+      "east_phase_rad": 4.71238898038469
+    }
+  ],
+  "screen_update": {
+    "at_s": 0.18,
+    "valid_after_s": 0.4,
+    "changed_impedance": 865,
+    "phase_gap_s": [
+      0.79,
+      1.05
+    ],
+    "screen_index": 1
+  },
+  "licensed_exit": {
+    "crew": "e1",
+    "start_s": 0.78,
+    "finish_limit_s": 2.2,
+    "alternate_exit": "door-ramp",
+    "hold_point_index": 22
+  }
+}
