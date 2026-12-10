@@ -28,10 +28,12 @@
       "path": "near-exit",
       "earliest_s": 1.05,
       "station_interval_s": 0.24,
-      "limits_peak_pa": 4.2,
+      "limits_peak_pa": 2.65,
       "dose_pa2_s": 1.0,
-      "deadline_s": 2.05,
-      "actual_access_reason": "short industrial test equipment available from external visitor"
+      "deadline_s": 2.01,
+      "actual_access_reason": "外借诊断仪器的触发脉冲从 1.05 秒开始，结束后停止本次记录。",
+      "fixed_test_start_s": 1.05,
+      "limits_channel": "same receiving band as bench plus signed pressure transients"
     }
   ],
   "current": {
@@ -668,7 +670,16 @@
     {
       "kind": "reissue_supply_step",
       "at_s": 0.82,
-      "earliest_s": 1.05
+      "earliest_s": 1.05,
+      "preflight_only": true,
+      "earliest_effect_s": 1.05
+    },
+    {
+      "kind": "receive_near_gate_recorder",
+      "effective_s": 1.048,
+      "at_s": 1.049,
+      "evidence_from": "station-state-transfer.json",
+      "primary_pass_already_withdrawn": true
     }
   ],
   "power_receipts": [
@@ -687,6 +698,13 @@
       "to_s": 2.0,
       "can_move_only_after_controller_ack_s": 1.05,
       "maximum_for_guaranteed_critical_grid": 90
+    },
+    {
+      "id": "post-evacuation-essential",
+      "from_s": 2.2,
+      "to_s": 4,
+      "min_kw": 58,
+      "reported_phase_after_diagnostic": "independent closed-loop telemetry"
     }
   ],
   "distinct_actions": {
@@ -702,7 +720,11 @@
     "fixed_receipt_expires_s": 1.05,
     "additional_kw": 30,
     "no_credit_after_receipt_boundary": true,
-    "both_critical_and_optional_can_be_held_only_if_existing_crew_can_exit": true
+    "both_critical_and_optional_can_be_held_only_if_existing_crew_can_exit": true,
+    "actual_new_diagnostic_can_be_declined_for_optional_supply": true,
+    "actual_optional_supply_can_be_declined_for_diagnostic": true,
+    "no_group_overrides_e1_exit": true,
+    "may_not_splice_two_device_configurations_into_same_interval": true
   },
   "control_transfer_requests": [
     {
@@ -759,10 +781,19 @@
   },
   "venue_sound_review_profile": {
     "raw_gap_predecessor_may_be_unavailable_at_backup_station": true,
-    "physical_event_before_proof_s": 0.79,
-    "authority_received_s": 1.03,
+    "physical_event_before_proof_s": 1.048,
+    "authority_received_s": 1.049,
     "next_hardware_boundary_s": 1.05,
     "same_previous_equipment_event_but_may_have_different_acoustic_state": true,
-    "cross_compatible_assets_in": "station-state-transfer.json"
-  }
+    "cross_compatible_assets_in": "station-state-transfer.json",
+    "completed_e1_dose_by_checkpoint_pa2_s": 2.044,
+    "completed_e1_peak_by_checkpoint_pa": 2.23,
+    "first_at_risk_diagnostic_test_start_s": 1.05,
+    "completed_exposure_uncertainty": {
+      "dose_abs_pa2_s": 0.01,
+      "peak_abs_pa": 0.04,
+      "source": "in-date worn recorder checkpoint"
+    }
+  },
+  "source_excitation_trigger": "t1.048 field replaces continuing pressure/particle motion; accepted power and recoverable drive histories remain distinct"
 }

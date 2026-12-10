@@ -281,6 +281,11 @@
     "y_range_m": [
       1.8,
       2.3
+    ],
+    "screen_index": 1,
+    "clear_crossing_y_m": [
+      2.15,
+      2.3
     ]
   },
   "source_reference_power_pa_s2": "peak planar drive at centre",
@@ -308,6 +313,8 @@
       90,
       180,
       270
-    ]
+    ],
+    "qualifying_drive_amplitude_error_fraction": 0.03,
+    "selected_boundary_data": "bench corroborates chosen band"
   }
 }

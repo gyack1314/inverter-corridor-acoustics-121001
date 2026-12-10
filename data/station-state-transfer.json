@@ -6,27 +6,34 @@
   ],
   "station_id": "battery-bay-h3",
   "source_clock": "inv-sound-rig-b",
-  "field_input_time_s": 0.79,
+  "field_input_time_s": 1.048,
   "equipment_epoch": "running-pair-v11",
-  "state_qualifies_only_corresponding_screen_before_s": 0.4,
   "field_assets": [
     {
       "state_id": "field-rise",
       "file": "field-rise.csv",
-      "physical_s": 0.79,
+      "physical_s": 1.048,
       "epoch": "running-pair-v11",
-      "sha256": "b45ea13a48a4fc0bf628685feca8f4cbb2e888b53ffe9bc12fbef2bd46bee46f",
-      "arrival_by_s": 1.0,
-      "admissible_under_same_scope": true
+      "sha256": "486b43f57650d8f8f5745a3e44b835453756ab73fd6d179dd0f8a0a8e4b13f93",
+      "arrival_by_s": 1.049,
+      "admissible_under_same_scope": true,
+      "motion_truth": "east",
+      "measurement_clock": "inv-sound-rig-b",
+      "receiver_configuration": "version-15",
+      "phase_tracker_known_for_interval": false
     },
     {
       "state_id": "field-fall",
       "file": "field-fall.csv",
-      "physical_s": 0.79,
+      "physical_s": 1.048,
       "epoch": "running-pair-v11",
-      "sha256": "24138cd8eedb24ad2a1eeb134423c3c8413062760e86592faf2b4ac6fc7b258d",
-      "arrival_by_s": 1.0,
-      "admissible_under_same_scope": true
+      "sha256": "09149b41c8600d9eabd82bf922a01ffeb734953a001f30691696be9af07a57e4",
+      "arrival_by_s": 1.049,
+      "admissible_under_same_scope": true,
+      "motion_truth": "west",
+      "measurement_clock": "inv-sound-rig-b",
+      "receiver_configuration": "version-15",
+      "phase_tracker_known_for_interval": false
     }
   ],
   "sample_clip_gap_interval_s": [
@@ -34,5 +41,51 @@
     1.05
   ],
   "fully_matched_supports_possible_emissions_only_after_check": true,
-  "temporary_auxiliary_operator_may_prove_old_receipt_even_if_field_mismatch": true
+  "temporary_auxiliary_operator_may_prove_old_receipt_even_if_field_mismatch": true,
+  "effective_screen_state": {
+    "index": 1,
+    "physical_effective_s": 0.4,
+    "observed_impedance_pa_s_m": 865
+  },
+  "receiver_source_epoch": "running-pair-v11",
+  "field_scope": {
+    "axis": "positive x runs west to east",
+    "sample_kind": "cell-vertex regular grid",
+    "source_tick_s": 1.048,
+    "time_registration_max_abs_s": 0.0001,
+    "pressure_uncertainty_pa": 0.038,
+    "velocity_uncertainty_m_s": 8e-05,
+    "quantity": "gauge pressure and two components of particle velocity",
+    "nominal_east_phase_not_superseding_gap": true,
+    "uncertainty_is_correlated_calibrated_template": true,
+    "independent_arbitrary_perturbations_of_all_grid_values_are_not_measured_support": true,
+    "fitting_qualification": {
+      "pressure_point_error_abs_pa": 0.038,
+      "collector_time_error_abs_s": 2.5e-05,
+      "amplitude_abs_pa": 0.04,
+      "gauge_zero_abs_pa": 0.01,
+      "center_x_abs_m": 0.0025,
+      "center_y_abs_m": 0.0025,
+      "width_abs_m": 0.002,
+      "speed_conformance_abs_m_s": 8e-05,
+      "allowed_east_phase_history": "constant unknown offset on remaining covered .79–1.05"
+    }
+  },
+  "recorder_history_gap_s": [
+    0.79,
+    1.048
+  ],
+  "synthetic_bench_resolution": [
+    192,
+    128
+  ],
+  "bench_excitation": {
+    "tag": "damper movement coincident with incoming short pressure pulse",
+    "state_phase_variants": "equal pressure snapshot, horizontal particle motion toward or away from near-exit",
+    "material_screen_revision": "screen-1-amended"
+  },
+  "supplemental_local_tracking": {
+    "before_checkpoint": "e1 already spent verified tracked dose in corridor and hold",
+    "must_carry_dose_for_actual_past": true
+  }
 }
